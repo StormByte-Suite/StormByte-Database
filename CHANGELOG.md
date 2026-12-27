@@ -21,7 +21,15 @@ If you landed here from a release link and have not read the tree:
 - License: dual LGPL v3.0-or-later / commercial, [LICENSE](https://github.com/StormByte-Suite/StormByte-Database/blob/master/LICENSE) and [COPYING.LGPLv3](https://github.com/StormByte-Suite/StormByte-Database/blob/master/COPYING.LGPLv3)
 
 ## [Unreleased]
-[Unreleased]: https://github.com/StormByte-Suite/StormByte-Database/compare/3.0.0...HEAD
+[Unreleased]: https://github.com/StormByte-Suite/StormByte-Database/compare/3.0.1...HEAD
+
+## [3.0.1] - 2026-12-27
+
+### Changed
+
+- Removed C++26 module search in cmake
+
+[3.0.1]: https://github.com/StormByte-Suite/StormByte-Database/compare/3.0.0...3.0.1
 
 ## [3.0.0] - 2026-11-04
 
